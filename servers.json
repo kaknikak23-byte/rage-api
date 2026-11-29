@@ -1,30 +1,9 @@
 [
-    {
-        "online": "3",
-        "maxonline": "1000",
-        "color": "FF0000",
-        "x2": "true",
-        "key": "1",
-        "name": "TEST",
-        "firstname": "TEST",
-        "secondname": "",
-        "url": "188.127.241.74",
-        "ip": "188.127.241.74",
-        "port": "3975"
-
-    },
-    {
-        "online": "120",
-        "maxonline": "1000",
-        "color": "FFFFFF",
-        "x2": "true",
-        "key": "1",
-        "name": "PLATINUM",
-        "firstname": "PLATINUM",
-        "secondname": "",
-        "url": "188.127.241.74",
-        "ip": "188.127.241.74",
-        "port": "3975"
-
-    }
+  {
+    "maxonline": "1300",
+    "key": "1",
+    "name": "PLATINUM",
+    "ip": "188.127.241.74",
+    "port": "3975"
+  }
 ]
